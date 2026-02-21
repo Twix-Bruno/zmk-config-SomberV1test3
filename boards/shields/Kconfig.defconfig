@@ -1,0 +1,6 @@
+if SHIELD_SomberV1test
+
+config ZMK_KEYBOARD_NAME
+    default "SomberV1test"
+
+endif
